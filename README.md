@@ -105,35 +105,3 @@ findocs-ai/
 └── docs/                        ← architecture notes, blog outline
 ```
 
-## Definition of done
-
-- [ ] Public GitHub repo with clean README and reproducible setup
-- [ ] Live demo URL working
-- [ ] 100-item eval set published in repo
-- [ ] At least 8 configurations evaluated with numeric results
-- [ ] Blog post published with specific quantitative findings
-- [ ] 90-second demo video linked from README
-- [ ] Architecture diagram in README
-
-## Budget
-
-Total expected cost across the project: **US$30–60**.
-- OpenAI embeddings: ~$5 (one-time indexing)
-- Claude API: ~$15–30 (development + eval runs)
-- Qdrant Cloud: free tier
-- Cohere rerank: free tier (1000 calls/month)
-- AWS Lambda + API Gateway: pennies (free tier covers it)
-- Vercel: free tier
-
-## What "good" looks like for a hiring manager
-
-When they open your repo, they should see in the first 30 seconds:
-1. A working live demo link
-2. A specific quantitative finding in the README (e.g., "Reranker improved Recall@5 by 18pp")
-3. An architecture diagram
-4. A `docs/decisions.md` showing you thought about tradeoffs
-
-When they open the blog post, they should find:
-1. The problem framed as a finance-industry problem, not a tech problem
-2. A specific table of ablation results
-3. One paragraph on what you got wrong or would do differently
